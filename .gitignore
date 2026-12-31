@@ -1,0 +1,25 @@
+# Only reviewed source files belong in this backup.
+/*
+!/.gitignore
+!/tests/
+/tests/*
+!/MainForm.cs
+!/MainForm.Pairing.cs
+!/PackEngine.cs
+!/PackPlan.cs
+!/PasswordLedger.cs
+!/Program.cs
+!/ProxyDialog.cs
+!/ProxySettings.cs
+!/RjLookup.cs
+!/AutoPack.csproj
+!/app.manifest
+!/build.ps1
+!/启动自动打包.vbs
+!/README.md
+!/tests/AutoPack.Tests.csproj
+!/tests/ManualChecks.cs
+!/tests/PlanChecks.cs
+!/tests/Program.cs
+!/tests/ProxyChecks.cs
+!/tests/UiChecks.cs
